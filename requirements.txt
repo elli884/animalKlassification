@@ -1,0 +1,6 @@
+img2vec-pytorch
+Pillow
+torch
+numpy
+matplotlib
+scikit-learn
